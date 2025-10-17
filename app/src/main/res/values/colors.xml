@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="dark_gray">#FF1A1A1A</color>
+    <color name="charcoal">#FF2D2D2D</color>
+    <color name="red">#FFFF3B30</color>
+    <color name="dark_red">#FFCC0000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_gray">#FFD1D1D1</color>
+
+    <color name="primary_background">@color/black</color>
+    <color name="display_background">@color/dark_gray</color>
+    <color name="number_button">@color/charcoal</color>
+    <color name="operation_button">@color/red</color>
+    <color name="memory_button">@color/dark_red</color>
+    <color name="special_button">@color/dark_red</color>
+    <color name="equals_button">@color/red</color>
+    <color name="button_text">@color/white</color>
+    <color name="display_text">@color/white</color>
+</resources>
